@@ -43,7 +43,7 @@ About deprecated old images, see [DEPRECATED](DEPRECATED.md).
 #### Debian version
 
 ```Dockerfile
-FROM fluent/fluentd:v1.19-debian
+FROM fluent/fluentd:v1.20-debian
 
 # Use root account to use apt
 USER root
